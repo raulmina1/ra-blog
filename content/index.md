@@ -128,11 +128,11 @@ semantic_class: note
 <!-- DAILY:BEGIN -->
 <div class="home-grid home-grid-2">
 
-<a class="home-card internal" href="./Daily/2026-11-28">
+<a class="home-card internal" href="./Daily/2026-11-29">
   <span class="home-card-icon">🗞️</span>
-  <span class="home-card-title">Brent posts its first weekly gain of November while WTI loses…</span>
-  <span class="home-card-desc">A rollover on Sunday keeps the geopolitical premium and leaves the structural surplus underneath it untouched.</span>
-  <span class="home-card-meta">28 Nov 2026 · Daily Brief · 7 stories</span>
+  <span class="home-card-title">Top Modelle der Welt HEUTE — kein neuer Frontier-Checkpoint</span>
+  <span class="home-card-desc">Die Bewegung dieser Woche kam über Werkzeuge, Preise und Policy, nicht über neue Gewichte.</span>
+  <span class="home-card-meta">29 Nov 2026 · Daily Brief · 7 stories</span>
 </a>
 
 <a class="home-card internal" href="./Daily/">

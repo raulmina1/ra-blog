@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-11-28|28 Nov 2026]] | Brent posts its first weekly gain of November while WTI loses a fourth week in a row |
+| [[Daily/2026-11-29|29 Nov 2026]] | Brent über 95 Dollar — erster Wochengewinn im November |

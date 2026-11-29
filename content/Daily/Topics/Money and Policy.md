@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-11-28|28 Nov 2026]] | The peso's official rate rose 1.08 % to 3,630.89 while business confidence fell again |
+| [[Daily/2026-11-29|29 Nov 2026]] | Wirtschaft wächst nur 0,5 % — Prognosen für 2026 auf 2,3 % gesenkt |
