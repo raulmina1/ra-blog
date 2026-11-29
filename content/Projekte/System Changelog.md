@@ -25,6 +25,10 @@ for the pipeline itself.
 
 <!-- ENTRIES -->
 
+### 29 Nov 2026
+- **1 new automation**
+  - Security Center refresh · alle 30 Min
+
 ### 28 Nov 2026
 - **1 new automation**
   - Guard montaje /c · alle 15 Min
