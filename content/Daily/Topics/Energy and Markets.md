@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-11-29|29 Nov 2026]] | Brent über 95 Dollar — erster Wochengewinn im November |
+| [[Daily/2026-11-30|30 Nov 2026]] | Brent heads for its first monthly loss in five |

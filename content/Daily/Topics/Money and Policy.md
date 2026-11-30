@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-11-29|29 Nov 2026]] | Wirtschaft wächst nur 0,5 % — Prognosen für 2026 auf 2,3 % gesenkt |
+| [[Daily/2026-11-30|30 Nov 2026]] | US trade deficit widens to a 19-month high |
