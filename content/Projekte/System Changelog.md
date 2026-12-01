@@ -25,6 +25,11 @@ for the pipeline itself.
 
 <!-- ENTRIES -->
 
+### 01 Dec 2026
+- **4 new automations**
+  - Daily Note Health · täglich 22:50 — knowledge graph
+- **New capabilities** — Daily Note Routing
+
 ### 29 Nov 2026
 - **1 new automation**
   - Security Center refresh · alle 30 Min
