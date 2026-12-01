@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-11-30|30 Nov 2026]] | Perplexity lets agents read the web as of an earlier date |
+| [[Daily/2026-12-01|1 Dec 2026]] | Antigravity's Orchestrator switches models mid-task |

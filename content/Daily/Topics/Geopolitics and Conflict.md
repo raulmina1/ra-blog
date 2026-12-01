@@ -25,4 +25,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-11-30|30 Nov 2026]] | DLR: cavern storage at Etzel could avoid 88 % of hydrogen curtailment |
+| [[Daily/2026-12-01|1 Dec 2026]] | The gap is €1.48/kg awarded against €6.70/kg offtake |

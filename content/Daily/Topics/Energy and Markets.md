@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-11-30|30 Nov 2026]] | Brent heads for its first monthly loss in five |
+| [[Daily/2026-12-01|1 Dec 2026]] | OPEC+ deadlock, and Iraq says it is not leaving |

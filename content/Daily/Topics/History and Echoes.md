@@ -25,6 +25,8 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 The reporting keeps anchoring today to a specific past moment ("since 2008", "lowest since 2016"). Each row is an anchor the source chose itself, quoted, not interpreted.
 
+- **2026-12-01** — Worst since March), −3.8 % (Nasdaq) and −1.8 % (Dow)
+- **2026-12-01** — The weakest since April 2025
 - **2026-11-30** — The first monthly decline since June and the first in five months
 - **2026-11-27** — The highest since 2009
 - **2026-11-27** — The highest since 2023, and third-quarter GDP was revised up to 4.3 % from 3.5 %
@@ -52,4 +54,4 @@ The reporting keeps anchoring today to a specific past moment ("since 2008", "lo
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-11-30|30 Nov 2026]] | 1 dated precedents quoted today |
+| [[Daily/2026-12-01|1 Dec 2026]] | 2 dated precedents quoted today |

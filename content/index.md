@@ -128,11 +128,11 @@ semantic_class: note
 <!-- DAILY:BEGIN -->
 <div class="home-grid home-grid-2">
 
-<a class="home-card internal" href="./Daily/2026-11-30">
+<a class="home-card internal" href="./Daily/2026-12-01">
   <span class="home-card-icon">🗞️</span>
-  <span class="home-card-title">Perplexity lets agents read the web as of an earlier date</span>
-  <span class="home-card-desc">Look-ahead bias is the quiet failure mode of agent benchmarks and backtests.</span>
-  <span class="home-card-meta">30 Nov 2026 · Daily Brief · 7 stories</span>
+  <span class="home-card-title">Antigravity's Orchestrator switches models mid-task</span>
+  <span class="home-card-desc">This is the practical answer to the routing problem: static model routers break on long tasks because complexity shifts mid-flight.</span>
+  <span class="home-card-meta">1 Dec 2026 · Daily Brief · 7 stories</span>
 </a>
 
 <a class="home-card internal" href="./Daily/">
