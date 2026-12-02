@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-01|1 Dec 2026]] | Antigravity's Orchestrator switches models mid-task |
+| [[Daily/2026-12-02|2 Dec 2026]] | Claude agents inside the customer's own data centre |

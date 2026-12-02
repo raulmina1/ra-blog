@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-01|1 Dec 2026]] | OPEC+ deadlock, and Iraq says it is not leaving |
+| [[Daily/2026-12-02|2 Dec 2026]] | NATO ministers meet with a war escalating |

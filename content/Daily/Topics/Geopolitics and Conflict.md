@@ -25,4 +25,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-01|1 Dec 2026]] | The gap is €1.48/kg awarded against €6.70/kg offtake |
+| [[Daily/2026-12-02|2 Dec 2026]] | Freiburg's waste trucks now run on hydrogen made on site |

@@ -128,11 +128,11 @@ semantic_class: note
 <!-- DAILY:BEGIN -->
 <div class="home-grid home-grid-2">
 
-<a class="home-card internal" href="./Daily/2026-12-01">
+<a class="home-card internal" href="./Daily/2026-12-02">
   <span class="home-card-icon">🗞️</span>
-  <span class="home-card-title">Antigravity's Orchestrator switches models mid-task</span>
-  <span class="home-card-desc">This is the practical answer to the routing problem: static model routers break on long tasks because complexity shifts mid-flight.</span>
-  <span class="home-card-meta">1 Dec 2026 · Daily Brief · 7 stories</span>
+  <span class="home-card-title">Claude agents inside the customer's own data centre</span>
+  <span class="home-card-desc">The two announcements answer the same objection from European buyers: data residency and billing control.</span>
+  <span class="home-card-meta">2 Dec 2026 · Daily Brief · 7 stories</span>
 </a>
 
 <a class="home-card internal" href="./Daily/">

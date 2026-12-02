@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-01|1 Dec 2026]] | November ends with a bounce, not a recovery |
+| [[Daily/2026-12-02|2 Dec 2026]] | Fuel prices frozen through December |
