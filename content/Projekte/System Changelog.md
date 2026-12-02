@@ -25,6 +25,10 @@ for the pipeline itself.
 
 <!-- ENTRIES -->
 
+### 02 Dec 2026
+- **3 new automations**
+- **New capabilities** — OCR Handschrift
+
 ### 01 Dec 2026
 - **4 new automations**
   - Daily Note Health · täglich 22:50 — knowledge graph
