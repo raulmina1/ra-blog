@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-02|2 Dec 2026]] | Claude agents inside the customer's own data centre |
+| [[Daily/2026-12-03|3 Dec 2026]] | GPT-6.2 Astra clears the UK's hardest cyber test in five hours |

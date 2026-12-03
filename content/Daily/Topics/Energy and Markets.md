@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-02|2 Dec 2026]] | NATO ministers meet with a war escalating |
+| [[Daily/2026-12-03|3 Dec 2026]] | Brussels drops fixed gas storage targets |

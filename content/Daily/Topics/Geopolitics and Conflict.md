@@ -25,4 +25,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-02|2 Dec 2026]] | Freiburg's waste trucks now run on hydrogen made on site |
+| [[Daily/2026-12-03|3 Dec 2026]] | Trump: no deal with Iran — and an LNG carrier is hit |

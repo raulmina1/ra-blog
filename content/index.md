@@ -128,11 +128,11 @@ semantic_class: note
 <!-- DAILY:BEGIN -->
 <div class="home-grid home-grid-2">
 
-<a class="home-card internal" href="./Daily/2026-12-02">
+<a class="home-card internal" href="./Daily/2026-12-03">
   <span class="home-card-icon">🗞️</span>
-  <span class="home-card-title">Claude agents inside the customer's own data centre</span>
-  <span class="home-card-desc">The two announcements answer the same objection from European buyers: data residency and billing control.</span>
-  <span class="home-card-meta">2 Dec 2026 · Daily Brief · 7 stories</span>
+  <span class="home-card-title">GPT-6.2 Astra clears the UK's hardest cyber test in five hours</span>
+  <span class="home-card-desc">Offensive cyber capability is now a procurement category, not a research result.</span>
+  <span class="home-card-meta">3 Dec 2026 · Daily Brief · 7 stories</span>
 </a>
 
 <a class="home-card internal" href="./Daily/">
