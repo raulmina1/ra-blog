@@ -25,6 +25,9 @@ for the pipeline itself.
 
 <!-- ENTRIES -->
 
+### 03 Dec 2026
+- **New capabilities** — Image Processor
+
 ### 02 Dec 2026
 - **3 new automations**
 - **New capabilities** — OCR Handschrift
