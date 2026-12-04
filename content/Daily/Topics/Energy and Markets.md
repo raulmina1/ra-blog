@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-03|3 Dec 2026]] | Brussels drops fixed gas storage targets |
+| [[Daily/2026-12-04|4 Dec 2026]] | Five German TSOs order one booking platform for the hydrogen core network |

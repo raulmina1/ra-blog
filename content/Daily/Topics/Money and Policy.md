@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-03|3 Dec 2026]] | Fed: 93 of 93 economists see a hike on 9 December |
+| [[Daily/2026-12-04|4 Dec 2026]] | Peso is December's best-performing LatAm currency — and the TRM turns back up |

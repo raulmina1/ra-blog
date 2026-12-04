@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-03|3 Dec 2026]] | GPT-6.2 Astra clears the UK's hardest cyber test in five hours |
+| [[Daily/2026-12-04|4 Dec 2026]] | OpenAI puts Dots on every Plus plan — and into the EEA, UK and Switzerland |
