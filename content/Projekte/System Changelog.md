@@ -25,6 +25,10 @@ for the pipeline itself.
 
 <!-- ENTRIES -->
 
+### 04 Dec 2026
+- **1 new automation**
+  - Wörterbuch Auto-Sync · alle 10 Min
+
 ### 03 Dec 2026
 - **New capabilities** — Image Processor
 
