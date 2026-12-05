@@ -25,6 +25,10 @@ for the pipeline itself.
 
 <!-- ENTRIES -->
 
+### 05 Dec 2026
+- **1 new automation**
+- **New capabilities** — Hermes Agent
+
 ### 04 Dec 2026
 - **1 new automation**
   - Wörterbuch Auto-Sync · alle 10 Min
