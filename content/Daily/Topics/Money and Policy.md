@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-04|4 Dec 2026]] | Peso is December's best-performing LatAm currency — and the TRM turns back up |
+| [[Daily/2026-12-05|5 Dec 2026]] | Peso is December's best-performing LatAm currency — and the TRM turns back up |

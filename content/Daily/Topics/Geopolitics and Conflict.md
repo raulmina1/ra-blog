@@ -25,4 +25,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-04|4 Dec 2026]] | NATO: \$67 bn of \$70 bn delivered — and no consensus on shooting down missiles |
+| [[Daily/2026-12-05|5 Dec 2026]] | NATO: \$67 bn of \$70 bn delivered — and no consensus on shooting down missiles |
