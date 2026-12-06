@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-05|5 Dec 2026]] | Five German TSOs order one booking platform for the hydrogen core network |
+| [[Daily/2026-12-06|6 Dec 2026]] | Germany's energy package slips — and the renewables levy loses its EU clearance on 31 December |

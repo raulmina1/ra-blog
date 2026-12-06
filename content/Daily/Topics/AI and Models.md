@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-05|5 Dec 2026]] | OpenAI puts Dots on every Plus plan — and into the EEA, UK and Switzerland |
+| [[Daily/2026-12-06|6 Dec 2026]] | The frontier did not move — the open-weight and on-device edge did: Qwen 4, Nemotron 4… |

@@ -128,11 +128,11 @@ semantic_class: note
 <!-- DAILY:BEGIN -->
 <div class="home-grid home-grid-2">
 
-<a class="home-card internal" href="./Daily/2026-12-05">
+<a class="home-card internal" href="./Daily/2026-12-06">
   <span class="home-card-icon">🗞️</span>
-  <span class="home-card-title">OpenAI puts Dots on every Plus plan — and into the EEA, UK…</span>
-  <span class="home-card-desc">> What?</span>
-  <span class="home-card-meta">5 Dec 2026 · Daily Brief · 7 stories</span>
+  <span class="home-card-title">The frontier did not move — the open-weight and on-device…</span>
+  <span class="home-card-desc">The three launches point the same way: Chinese labs are pushing capability into weights you can run yourself.</span>
+  <span class="home-card-meta">6 Dec 2026 · Daily Brief · 7 stories</span>
 </a>
 
 <a class="home-card internal" href="./Daily/">
