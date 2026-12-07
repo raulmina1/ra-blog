@@ -128,11 +128,11 @@ semantic_class: note
 <!-- DAILY:BEGIN -->
 <div class="home-grid home-grid-2">
 
-<a class="home-card internal" href="./Daily/2026-12-06">
+<a class="home-card internal" href="./Daily/2026-12-07">
   <span class="home-card-icon">🗞️</span>
-  <span class="home-card-title">The frontier did not move — the open-weight and on-device…</span>
-  <span class="home-card-desc">The three launches point the same way: Chinese labs are pushing capability into weights you can run yourself.</span>
-  <span class="home-card-meta">6 Dec 2026 · Daily Brief · 7 stories</span>
+  <span class="home-card-title">Berlin's €1.5 bn hydrogen window "is a good addition, but not…</span>
+  <span class="home-card-desc">Ten measures, €1.5 bn and no final investment decision for a single large project in 2026.</span>
+  <span class="home-card-meta">7 Dec 2026 · Daily Brief · 7 stories</span>
 </a>
 
 <a class="home-card internal" href="./Daily/">

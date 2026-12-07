@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-06|6 Dec 2026]] | Germany's energy package slips — and the renewables levy loses its EU clearance on 31 December |
+| [[Daily/2026-12-07|7 Dec 2026]] | Berlin's €1.5 bn hydrogen window "is a good addition, but not enough" — 0.2 GW installed… |

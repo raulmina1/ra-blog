@@ -25,4 +25,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-06|6 Dec 2026]] | An AI agent probed 26 payment providers — 737,000 card numbers, 185,000 with CVVs, are now on a… |
+| [[Daily/2026-12-07|7 Dec 2026]] | Europe puts sanctions relief on the table — with a snapback clause — and Moscow calls the… |

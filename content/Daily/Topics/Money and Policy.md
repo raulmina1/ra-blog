@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-06|6 Dec 2026]] | Intelligence report: FARC dissidents target 500 kV transmission towers; 400 troops sent to… |
+| [[Daily/2026-12-07|7 Dec 2026]] | Fed hikes on Wednesday into a shrinking labour market — and US equities start trading 23 hours… |

@@ -25,6 +25,8 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 The reporting keeps anchoring today to a specific past moment ("since 2008", "lowest since 2016"). Each row is an anchor the source chose itself, quoted, not interpreted.
 
+- **2026-12-07** — BNEF totals $1.8 tn raised since 2020, of which at least $1 tn matures within five years
+- **2026-12-07** — Anthropic has been in a holding pattern since October and OpenAI has paused its own work
 - **2026-12-01** — Worst since March), −3.8 % (Nasdaq) and −1.8 % (Dow)
 - **2026-12-01** — The weakest since April 2025
 - **2026-11-30** — The first monthly decline since June and the first in five months
@@ -54,4 +56,4 @@ The reporting keeps anchoring today to a specific past moment ("since 2008", "lo
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-01|1 Dec 2026]] | 2 dated precedents quoted today |
+| [[Daily/2026-12-07|7 Dec 2026]] | 2 dated precedents quoted today |
