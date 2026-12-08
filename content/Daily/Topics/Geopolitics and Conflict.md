@@ -25,4 +25,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-07|7 Dec 2026]] | Europe puts sanctions relief on the table — with a snapback clause — and Moscow calls the… |
+| [[Daily/2026-12-08|8 Dec 2026]] | Zelensky: Russia is "at its weakest on the battlefield in years" — and he was not invited to… |

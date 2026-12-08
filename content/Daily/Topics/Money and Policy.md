@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-07|7 Dec 2026]] | Fed hikes on Wednesday into a shrinking labour market — and US equities start trading 23 hours… |
+| [[Daily/2026-12-08|8 Dec 2026]] | The Fed starts its last meeting of 2026 today — a hike is priced, and Trump has said he would… |

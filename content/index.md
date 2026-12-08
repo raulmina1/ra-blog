@@ -128,11 +128,11 @@ semantic_class: note
 <!-- DAILY:BEGIN -->
 <div class="home-grid home-grid-2">
 
-<a class="home-card internal" href="./Daily/2026-12-07">
+<a class="home-card internal" href="./Daily/2026-12-08">
   <span class="home-card-icon">🗞️</span>
-  <span class="home-card-title">Berlin's €1.5 bn hydrogen window "is a good addition, but not…</span>
-  <span class="home-card-desc">Ten measures, €1.5 bn and no final investment decision for a single large project in 2026.</span>
-  <span class="home-card-meta">7 Dec 2026 · Daily Brief · 7 stories</span>
+  <span class="home-card-title">Amazon says a 62-billion-parameter robotics model already…</span>
+  <span class="home-card-desc">The agent argument is moving from software into manipulation: a policy network that generalises across tasks is the prerequisite for warehouse and.</span>
+  <span class="home-card-meta">8 Dec 2026 · Daily Brief · 7 stories</span>
 </a>
 
 <a class="home-card internal" href="./Daily/">

@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-07|7 Dec 2026]] | Gemini's API learns to change instructions mid-conversation — the plumbing agent loops actually… |
+| [[Daily/2026-12-08|8 Dec 2026]] | Amazon says a 62-billion-parameter robotics model already runs on ~500 production robots |

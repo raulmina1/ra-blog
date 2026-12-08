@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-07|7 Dec 2026]] | Berlin's €1.5 bn hydrogen window "is a good addition, but not enough" — 0.2 GW installed… |
+| [[Daily/2026-12-08|8 Dec 2026]] | Brent falls a fourth session to \$89.3 — the surplus beats the mines in Hormuz |
