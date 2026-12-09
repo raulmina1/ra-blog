@@ -25,4 +25,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-08|8 Dec 2026]] | Zelensky: Russia is "at its weakest on the battlefield in years" — and he was not invited to… |
+| [[Daily/2026-12-09|9 Dec 2026]] | Witkoff sits with Putin in St Petersburg today - while Brussels quietly becomes the other track |

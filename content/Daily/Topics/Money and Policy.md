@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-08|8 Dec 2026]] | The Fed starts its last meeting of 2026 today — a hike is priced, and Trump has said he would… |
+| [[Daily/2026-12-09|9 Dec 2026]] | Ecopetrol buys 49 % of a 1,087 MW wind cluster in La Guajira - the oil company as renewables… |
