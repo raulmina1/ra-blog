@@ -128,11 +128,11 @@ semantic_class: note
 <!-- DAILY:BEGIN -->
 <div class="home-grid home-grid-2">
 
-<a class="home-card internal" href="./Daily/2026-12-09">
+<a class="home-card internal" href="./Daily/2026-12-10">
   <span class="home-card-icon">🗞️</span>
-  <span class="home-card-title">S&P puts hyperscaler capex above &#36;1.4 trillion for 2027 - and…</span>
+  <span class="home-card-title">The "cheaper Opus 5.5" story in today's wires is three months…</span>
   <span class="home-card-desc">> Why it matters?</span>
-  <span class="home-card-meta">9 Dec 2026 · Daily Brief · 7 stories</span>
+  <span class="home-card-meta">10 Dec 2026 · Daily Brief · 7 stories</span>
 </a>
 
 <a class="home-card internal" href="./Daily/">

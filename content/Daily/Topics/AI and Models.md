@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-09|9 Dec 2026]] | S&P puts hyperscaler capex above \$1.4 trillion for 2027 - and says agents, not training, will… |
+| [[Daily/2026-12-10|10 Dec 2026]] | The "cheaper Opus 5.5" story in today's wires is three months old - the live axis is the price… |

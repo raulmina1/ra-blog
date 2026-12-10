@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-09|9 Dec 2026]] | Ecopetrol buys 49 % of a 1,087 MW wind cluster in La Guajira - the oil company as renewables… |
+| [[Daily/2026-12-10|10 Dec 2026]] | The Fed hikes to 4.00-4.25 % and writes two more increases into 2027 |

@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-09|9 Dec 2026]] | Berlin pays €5.85m to convert one gas line to hydrogen in Brunsbüttel - build starts end-2028 |
+| [[Daily/2026-12-10|10 Dec 2026]] | Brent settles at \$89.70, a two-week low - the barrels arrived, the mines did not escalate |
