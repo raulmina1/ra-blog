@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-10|10 Dec 2026]] | The "cheaper Opus 5.5" story in today's wires is three months old - the live axis is the price… |
+| [[Daily/2026-12-11|11 Dec 2026]] | Kein Frontier-Start, dafür ein pausiertes Rechenzentrum: die Achse ist jetzt die Finanzierung |

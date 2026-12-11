@@ -128,11 +128,11 @@ semantic_class: note
 <!-- DAILY:BEGIN -->
 <div class="home-grid home-grid-2">
 
-<a class="home-card internal" href="./Daily/2026-12-10">
+<a class="home-card internal" href="./Daily/2026-12-11">
   <span class="home-card-icon">🗞️</span>
-  <span class="home-card-title">The "cheaper Opus 5.5" story in today's wires is three months…</span>
-  <span class="home-card-desc">> Why it matters?</span>
-  <span class="home-card-meta">10 Dec 2026 · Daily Brief · 7 stories</span>
+  <span class="home-card-title">Kein Frontier-Start, dafür ein pausiertes Rechenzentrum: die…</span>
+  <span class="home-card-desc">Die Frage ist nicht mehr „welches Modell führt“, sondern „wer beantwortet 2027 deinen API-Call bezahlbar“.</span>
+  <span class="home-card-meta">11 Dec 2026 · Daily Brief · 7 stories</span>
 </a>
 
 <a class="home-card internal" href="./Daily/">

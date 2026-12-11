@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-10|10 Dec 2026]] | Brent settles at \$89.70, a two-week low - the barrels arrived, the mines did not escalate |
+| [[Daily/2026-12-11|11 Dec 2026]] | Brent fällt unter 89,5 \$ und steuert auf minus 5 % in der Woche zu — der Risikoaufschlag… |

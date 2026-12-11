@@ -25,4 +25,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-10|10 Dec 2026]] | Ghana's central bank names "agent swarm" attacks after a payment-system breach |
+| [[Daily/2026-12-11|11 Dec 2026]] | „Erfurter Modell“: Kapazität über drei Netzebenen reserviert — der erste Vertrag dieser Art |

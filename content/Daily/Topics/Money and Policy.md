@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-10|10 Dec 2026]] | The Fed hikes to 4.00-4.25 % and writes two more increases into 2027 |
+| [[Daily/2026-12-11|11 Dec 2026]] | Fitch bestätigt „BB" — aber das Einnahmenpaket ist um 42 Billionen Pesos geschrumpft |
