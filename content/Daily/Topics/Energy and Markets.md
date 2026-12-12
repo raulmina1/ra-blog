@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-11|11 Dec 2026]] | Brent fällt unter 89,5 \$ und steuert auf minus 5 % in der Woche zu — der Risikoaufschlag… |
+| [[Daily/2026-12-12|12 Dec 2026]] | Brent schließt bei 88,3 \$ auf einem Vier-Monats-Tief — die Woche endet mit minus 6 %, Henry Hub… |

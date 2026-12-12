@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-11|11 Dec 2026]] | Fitch bestätigt „BB" — aber das Einnahmenpaket ist um 42 Billionen Pesos geschrumpft |
+| [[Daily/2026-12-12|12 Dec 2026]] | Steuerreform verliert ein Drittel ihres Volumens — 80,6 auf 53,8 Billionen Pesos, zweite… |

@@ -25,4 +25,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-11|11 Dec 2026]] | „Erfurter Modell“: Kapazität über drei Netzebenen reserviert — der erste Vertrag dieser Art |
+| [[Daily/2026-12-12|12 Dec 2026]] | Group-IB dokumentiert KI-Agenten in Banken: 54 Finanzinstitute betroffen, neun… |
