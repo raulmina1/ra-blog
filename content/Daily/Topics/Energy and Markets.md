@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-12|12 Dec 2026]] | Brent schließt bei 88,3 \$ auf einem Vier-Monats-Tief — die Woche endet mit minus 6 %, Henry Hub… |
+| [[Daily/2026-12-13|13 Dec 2026]] | Brent schließt bei 88,3 \$ auf einem Vier-Monats-Tief — die Woche endet mit minus 6 %, Henry Hub… |

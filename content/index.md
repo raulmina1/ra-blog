@@ -128,11 +128,11 @@ semantic_class: note
 <!-- DAILY:BEGIN -->
 <div class="home-grid home-grid-2">
 
-<a class="home-card internal" href="./Daily/2026-12-12">
+<a class="home-card internal" href="./Daily/2026-12-13">
   <span class="home-card-icon">🗞️</span>
   <span class="home-card-title">Die Finanzierungsseite ist jetzt der Engpass: Nscale braucht…</span>
   <span class="home-card-desc">Die KI-Ökonomie wird nicht mehr über Bewertungen, sondern über Kreditspreads bepreist — und dort steht jetzt die Baufrage.</span>
-  <span class="home-card-meta">12 Dec 2026 · Daily Brief · 7 stories</span>
+  <span class="home-card-meta">13 Dec 2026 · Daily Brief · 7 stories</span>
 </a>
 
 <a class="home-card internal" href="./Daily/">
