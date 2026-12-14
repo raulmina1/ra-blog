@@ -25,4 +25,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-13|13 Dec 2026]] | Group-IB dokumentiert KI-Agenten in Banken: 54 Finanzinstitute betroffen, neun… |
+| [[Daily/2026-12-14|14 Dec 2026]] | EU-Innovationsfonds: 543 Mio. € für 49 Wärme- und Wasserstoffprojekte, 271 Mio. € davon an fünf… |

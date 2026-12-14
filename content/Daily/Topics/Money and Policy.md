@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-13|13 Dec 2026]] | Steuerreform verliert ein Drittel ihres Volumens — 80,6 auf 53,8 Billionen Pesos, zweite… |
+| [[Daily/2026-12-14|14 Dec 2026]] | Der Peso startet die Woche bei einer TRM von 3.507,07 — und das Gasabkommen mit PDVSA hängt an… |

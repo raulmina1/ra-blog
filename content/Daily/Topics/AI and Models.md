@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-13|13 Dec 2026]] | Die Finanzierungsseite ist jetzt der Engpass: Nscale braucht 30 Mrd. \$, 67 % der geplanten… |
+| [[Daily/2026-12-14|14 Dec 2026]] | Der System-Card zu GPT-6.3 Astra setzt das Modell auf die höchste Cyber-Stufe — und räumt 90 %… |

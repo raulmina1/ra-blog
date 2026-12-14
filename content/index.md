@@ -128,11 +128,11 @@ semantic_class: note
 <!-- DAILY:BEGIN -->
 <div class="home-grid home-grid-2">
 
-<a class="home-card internal" href="./Daily/2026-12-13">
+<a class="home-card internal" href="./Daily/2026-12-14">
   <span class="home-card-icon">🗞️</span>
-  <span class="home-card-title">Die Finanzierungsseite ist jetzt der Engpass: Nscale braucht…</span>
-  <span class="home-card-desc">Die KI-Ökonomie wird nicht mehr über Bewertungen, sondern über Kreditspreads bepreist — und dort steht jetzt die Baufrage.</span>
-  <span class="home-card-meta">13 Dec 2026 · Daily Brief · 7 stories</span>
+  <span class="home-card-title">Der System-Card zu GPT-6.3 Astra setzt das Modell auf die…</span>
+  <span class="home-card-desc">Die Zahl 90 % ist die belastbarste Angabe des Tages: Ein Angreifer braucht keinen Exploit mehr, er braucht ein Modell und eine Ziel-URL.</span>
+  <span class="home-card-meta">14 Dec 2026 · Daily Brief · 7 stories</span>
 </a>
 
 <a class="home-card internal" href="./Daily/">
