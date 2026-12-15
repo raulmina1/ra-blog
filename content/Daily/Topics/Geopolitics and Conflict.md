@@ -25,4 +25,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-14|14 Dec 2026]] | EU-Innovationsfonds: 543 Mio. € für 49 Wärme- und Wasserstoffprojekte, 271 Mio. € davon an fünf… |
+| [[Daily/2026-12-15|15 Dec 2026]] | Thyssenkrupp Nucera liefert 150 MW Elektrolyseure nach Tarragona — erster deutscher Großauftrag… |

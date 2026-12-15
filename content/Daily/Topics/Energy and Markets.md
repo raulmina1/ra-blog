@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-14|14 Dec 2026]] | Die IEA senkt die Angebotsprognose 2027 um 1,3 Mio. Barrel pro Tag — der Überschuss schrumpft… |
+| [[Daily/2026-12-15|15 Dec 2026]] | Brent settle bei 84,78 \$ — ein Cent Plus, während Trump ein Rohöl-Geschäft mit China ins Spiel… |

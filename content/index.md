@@ -128,11 +128,11 @@ semantic_class: note
 <!-- DAILY:BEGIN -->
 <div class="home-grid home-grid-2">
 
-<a class="home-card internal" href="./Daily/2026-12-14">
+<a class="home-card internal" href="./Daily/2026-12-15">
   <span class="home-card-icon">🗞️</span>
-  <span class="home-card-title">Der System-Card zu GPT-6.3 Astra setzt das Modell auf die…</span>
-  <span class="home-card-desc">Die Zahl 90 % ist die belastbarste Angabe des Tages: Ein Angreifer braucht keinen Exploit mehr, er braucht ein Modell und eine Ziel-URL.</span>
-  <span class="home-card-meta">14 Dec 2026 · Daily Brief · 7 stories</span>
+  <span class="home-card-title">OpenAI startet „Skydive" auf dem Mac: ein Rechner-Agent, der…</span>
+  <span class="home-card-desc">Der Ausschluss des EWR ist die eigentliche Nachricht für Raúl: dieselbe Fähigkeit, die hier erscheint.</span>
+  <span class="home-card-meta">15 Dec 2026 · Daily Brief · 7 stories</span>
 </a>
 
 <a class="home-card internal" href="./Daily/">

@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-14|14 Dec 2026]] | Der Peso startet die Woche bei einer TRM von 3.507,07 — und das Gasabkommen mit PDVSA hängt an… |
+| [[Daily/2026-12-15|15 Dec 2026]] | DAX hält die 25.000, Wall Street dreht ins Minus — und am Donnerstag hebt die EZB zum dritten… |
