@@ -128,11 +128,11 @@ semantic_class: note
 <!-- DAILY:BEGIN -->
 <div class="home-grid home-grid-2">
 
-<a class="home-card internal" href="./Daily/2026-12-15">
+<a class="home-card internal" href="./Daily/2026-12-16">
   <span class="home-card-icon">🗞️</span>
-  <span class="home-card-title">OpenAI startet „Skydive" auf dem Mac: ein Rechner-Agent, der…</span>
-  <span class="home-card-desc">Der Ausschluss des EWR ist die eigentliche Nachricht für Raúl: dieselbe Fähigkeit, die hier erscheint.</span>
-  <span class="home-card-meta">15 Dec 2026 · Daily Brief · 7 stories</span>
+  <span class="home-card-title">Naver startet mit „Bird" einen eigenen Verbraucher-Agenten</span>
+  <span class="home-card-desc">Nach Meta Muse, OpenAI Dots und Pickle ist das der erste große nationale Champion im Agentenmarkt.</span>
+  <span class="home-card-meta">16 Dec 2026 · Daily Brief · 7 stories</span>
 </a>
 
 <a class="home-card internal" href="./Daily/">

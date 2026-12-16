@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-15|15 Dec 2026]] | Brent settle bei 84,78 \$ — ein Cent Plus, während Trump ein Rohöl-Geschäft mit China ins Spiel… |
+| [[Daily/2026-12-16|16 Dec 2026]] | Ford stellt die Fahrzeugproduktion in Köln ein |

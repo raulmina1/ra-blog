@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-15|15 Dec 2026]] | OpenAI startet „Skydive" auf dem Mac: ein Rechner-Agent, der den Bildschirm live sieht und… |
+| [[Daily/2026-12-16|16 Dec 2026]] | Naver startet mit „Bird" einen eigenen Verbraucher-Agenten |

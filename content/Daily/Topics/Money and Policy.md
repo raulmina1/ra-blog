@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-15|15 Dec 2026]] | DAX hält die 25.000, Wall Street dreht ins Minus — und am Donnerstag hebt die EZB zum dritten… |
+| [[Daily/2026-12-16|16 Dec 2026]] | Steuerreform: keine Beschlussfähigkeit für die Abstimmung, Sitzungen bis 21. Dezember verlängert |
