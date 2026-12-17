@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-16|16 Dec 2026]] | Naver startet mit „Bird" einen eigenen Verbraucher-Agenten |
+| [[Daily/2026-12-17|17 Dec 2026]] | Vier US-Bundesstaaten verklagen OpenAI, Anthropic, Meta und Google auf ein Trainingsmoratorium |

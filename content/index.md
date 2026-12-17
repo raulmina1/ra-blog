@@ -128,11 +128,11 @@ semantic_class: note
 <!-- DAILY:BEGIN -->
 <div class="home-grid home-grid-2">
 
-<a class="home-card internal" href="./Daily/2026-12-16">
+<a class="home-card internal" href="./Daily/2026-12-17">
   <span class="home-card-icon">🗞️</span>
-  <span class="home-card-title">Naver startet mit „Bird" einen eigenen Verbraucher-Agenten</span>
-  <span class="home-card-desc">Nach Meta Muse, OpenAI Dots und Pickle ist das der erste große nationale Champion im Agentenmarkt.</span>
-  <span class="home-card-meta">16 Dec 2026 · Daily Brief · 7 stories</span>
+  <span class="home-card-title">Vier US-Bundesstaaten verklagen OpenAI, Anthropic, Meta und…</span>
+  <span class="home-card-desc">mit möglicher Wirkung auf US- und chinesische Labore gleichzeitig.</span>
+  <span class="home-card-meta">17 Dec 2026 · Daily Brief · 7 stories</span>
 </a>
 
 <a class="home-card internal" href="./Daily/">
