@@ -25,4 +25,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-17|17 Dec 2026]] | EU zeigt Solidarität mit Kiew, von der Leyen deutet Weihnachtsruhe als möglichen Anfang |
+| [[Daily/2026-12-18|18 Dec 2026]] | Kernnetzbetreiber bündeln Marktinformationen — 3,5 GW Entry reserviert |

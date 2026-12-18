@@ -128,11 +128,11 @@ semantic_class: note
 <!-- DAILY:BEGIN -->
 <div class="home-grid home-grid-2">
 
-<a class="home-card internal" href="./Daily/2026-12-17">
+<a class="home-card internal" href="./Daily/2026-12-18">
   <span class="home-card-icon">🗞️</span>
-  <span class="home-card-title">Vier US-Bundesstaaten verklagen OpenAI, Anthropic, Meta und…</span>
-  <span class="home-card-desc">mit möglicher Wirkung auf US- und chinesische Labore gleichzeitig.</span>
-  <span class="home-card-meta">17 Dec 2026 · Daily Brief · 7 stories</span>
+  <span class="home-card-title">Anthropic zahlt bis zu 100 Mio. &#36; für die Prüfung von 270…</span>
+  <span class="home-card-desc">und zugleich der erste Fall, in dem eine KI-Firma die Validierungskosten auf die Wissenschaft auslagert.</span>
+  <span class="home-card-meta">18 Dec 2026 · Daily Brief · 7 stories</span>
 </a>
 
 <a class="home-card internal" href="./Daily/">

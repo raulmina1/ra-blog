@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-17|17 Dec 2026]] | Brent springt 3 % auf rund 86 \$ — Iran greift Schiff-zu-Schiff-Umschläge an |
+| [[Daily/2026-12-18|18 Dec 2026]] | EU verhängt Rekordgeldbuße von 1,91 Mrd. € gegen TikTok |

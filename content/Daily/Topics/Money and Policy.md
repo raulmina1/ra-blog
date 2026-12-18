@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-17|17 Dec 2026]] | Steuerreform: Senat streicht 13 Artikel, Cámara billigt Artikel 7 mit 152 Stimmen — Frist 21.… |
+| [[Daily/2026-12-18|18 Dec 2026]] | Senat bewilligt 47 Artikel des Rettungspakets — Frist Montag, 21. Dezember |

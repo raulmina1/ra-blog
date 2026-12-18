@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-17|17 Dec 2026]] | Vier US-Bundesstaaten verklagen OpenAI, Anthropic, Meta und Google auf ein Trainingsmoratorium |
+| [[Daily/2026-12-18|18 Dec 2026]] | Anthropic zahlt bis zu 100 Mio. \$ für die Prüfung von 270 KI-Thesen in der Biologie |
