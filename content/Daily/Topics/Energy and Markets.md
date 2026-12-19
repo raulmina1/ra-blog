@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-18|18 Dec 2026]] | EU verhängt Rekordgeldbuße von 1,91 Mrd. € gegen TikTok |
+| [[Daily/2026-12-19|19 Dec 2026]] | Brent schließt bei 90,02 \$ — Woche +6,2 %, Prämie bepreist die Angriffsfrequenz, nicht einen… |

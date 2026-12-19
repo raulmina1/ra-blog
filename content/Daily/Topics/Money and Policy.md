@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-18|18 Dec 2026]] | Senat bewilligt 47 Artikel des Rettungspakets — Frist Montag, 21. Dezember |
+| [[Daily/2026-12-19|19 Dec 2026]] | Dritte US-Gewinnwoche in Folge — S&P 500 schließt 3,3 % im Plus, Nasdaq drei Tage +7,7 % |

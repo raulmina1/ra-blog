@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-18|18 Dec 2026]] | Anthropic zahlt bis zu 100 Mio. \$ für die Prüfung von 270 KI-Thesen in der Biologie |
+| [[Daily/2026-12-19|19 Dec 2026]] | Gemini Helium 55 Punkte auf AA v5.1 — Meta öffnet 30B-Muse Glimmer 1.5 (Apache 2.0) |
