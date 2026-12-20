@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-19|19 Dec 2026]] | Dritte US-Gewinnwoche in Folge — S&P 500 schließt 3,3 % im Plus, Nasdaq drei Tage +7,7 % |
+| [[Daily/2026-12-20|20 Dec 2026]] | Bitcoin wieder über 47.000 \$ — 313 Mio. \$ Short-Positionen aufgelöst, ETF-Abfluss beendet |

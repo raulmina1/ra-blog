@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-19|19 Dec 2026]] | Brent schließt bei 90,02 \$ — Woche +6,2 %, Prämie bepreist die Angriffsfrequenz, nicht einen… |
+| [[Daily/2026-12-20|20 Dec 2026]] | IRGC geht gegen Ship-to-Ship-Transfers vor — Ölexporte der Region bei 110 % des Vorkriegsniveaus |

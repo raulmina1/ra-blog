@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-19|19 Dec 2026]] | Gemini Helium 55 Punkte auf AA v5.1 — Meta öffnet 30B-Muse Glimmer 1.5 (Apache 2.0) |
+| [[Daily/2026-12-20|20 Dec 2026]] | Die Finanzierungsseite 2026: 97 % der Capex aus eigenem Cashflow, 278,8 Mrd. \$ Schulden… |

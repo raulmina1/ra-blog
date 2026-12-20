@@ -128,11 +128,11 @@ semantic_class: note
 <!-- DAILY:BEGIN -->
 <div class="home-grid home-grid-2">
 
-<a class="home-card internal" href="./Daily/2026-12-19">
+<a class="home-card internal" href="./Daily/2026-12-20">
   <span class="home-card-icon">🗞️</span>
-  <span class="home-card-title">Gemini Helium 55 Punkte auf AA v5.1 — Meta öffnet 30B-Muse…</span>
-  <span class="home-card-desc">> Warum relevant?</span>
-  <span class="home-card-meta">19 Dec 2026 · Daily Brief · 7 stories</span>
+  <span class="home-card-title">Die Finanzierungsseite 2026: 97 % der Capex aus eigenem…</span>
+  <span class="home-card-desc">genau die Position, in der Nscale im Dezember pausiert wurde.</span>
+  <span class="home-card-meta">20 Dec 2026 · Daily Brief · 7 stories</span>
 </a>
 
 <a class="home-card internal" href="./Daily/">
