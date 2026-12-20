@@ -25,6 +25,10 @@ for the pipeline itself.
 
 <!-- ENTRIES -->
 
+### 20 Dec 2026
+- **5 new automations**
+  - ActivityWatch Notes Sync · alle 30 Min — vault & notes
+
 ### 17 Dec 2026
 - **1 new automation**
 
