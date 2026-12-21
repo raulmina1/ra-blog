@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-20|20 Dec 2026]] | Bitcoin wieder über 47.000 \$ — 313 Mio. \$ Short-Positionen aufgelöst, ETF-Abfluss beendet |
+| [[Daily/2026-12-21|21 Dec 2026]] | Bitcoin gibt die Gewinne vom Samstag komplett ab — 45.550 \$, Angstindex 14, 12,6 Mrd. \$… |

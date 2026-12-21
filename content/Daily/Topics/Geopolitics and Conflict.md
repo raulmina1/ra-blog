@@ -25,4 +25,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-20|20 Dec 2026]] | Bank of Maharashtra meldet Vorfall bei zwei Konten — Bank of India schaltet Kenia-App ab |
+| [[Daily/2026-12-21|21 Dec 2026]] | Frankreich: Staatsanwaltschaft beziffert den Arkéa-Diebstahl auf 220 Mio. € — neun Personen in… |

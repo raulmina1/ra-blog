@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-20|20 Dec 2026]] | Die Finanzierungsseite 2026: 97 % der Capex aus eigenem Cashflow, 278,8 Mrd. \$ Schulden… |
+| [[Daily/2026-12-21|21 Dec 2026]] | Google Cloud halbiert Token-Kosten von Coding-Agenten mit einem Code-Graph auf Spanner |

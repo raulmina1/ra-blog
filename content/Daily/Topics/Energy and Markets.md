@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-20|20 Dec 2026]] | IRGC geht gegen Ship-to-Ship-Transfers vor — Ölexporte der Region bei 110 % des Vorkriegsniveaus |
+| [[Daily/2026-12-21|21 Dec 2026]] | Brent hält über 90 \$ — ANZ hält 100 \$ für möglich, Goldman 140 \$ 2027 nur bei stärkerem… |
