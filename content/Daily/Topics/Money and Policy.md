@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-21|21 Dec 2026]] | Bitcoin gibt die Gewinne vom Samstag komplett ab — 45.550 \$, Angstindex 14, 12,6 Mrd. \$… |
+| [[Daily/2026-12-22|22 Dec 2026]] | Ley de Rescate aprobada: Cámara 111:42, Senado 55:36 — 166 Artikel liegen bei Präsident De la… |

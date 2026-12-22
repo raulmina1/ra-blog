@@ -128,11 +128,11 @@ semantic_class: note
 <!-- DAILY:BEGIN -->
 <div class="home-grid home-grid-2">
 
-<a class="home-card internal" href="./Daily/2026-12-21">
+<a class="home-card internal" href="./Daily/2026-12-22">
   <span class="home-card-icon">🗞️</span>
-  <span class="home-card-title">Google Cloud halbiert Token-Kosten von Coding-Agenten mit…</span>
-  <span class="home-card-desc">> Warum relevant?</span>
-  <span class="home-card-meta">21 Dec 2026 · Daily Brief · 7 stories</span>
+  <span class="home-card-title">Anthropic startet Claude Opus 5.6 und Sonnet 5.6 — gleiche…</span>
+  <span class="home-card-desc">und die erste Anthropic-Version, die ihre eigenen Pre-training-Forschungen sperrt.</span>
+  <span class="home-card-meta">22 Dec 2026 · Daily Brief · 7 stories</span>
 </a>
 
 <a class="home-card internal" href="./Daily/">

@@ -25,4 +25,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-21|21 Dec 2026]] | Frankreich: Staatsanwaltschaft beziffert den Arkéa-Diebstahl auf 220 Mio. € — neun Personen in… |
+| [[Daily/2026-12-22|22 Dec 2026]] | BMWE fördert 260-MW-Exportprojekt in Indien mit 29,97 Mio. € — nucera liefert die Elektrolyseure |

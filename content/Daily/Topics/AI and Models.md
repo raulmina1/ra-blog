@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-21|21 Dec 2026]] | Google Cloud halbiert Token-Kosten von Coding-Agenten mit einem Code-Graph auf Spanner |
+| [[Daily/2026-12-22|22 Dec 2026]] | Anthropic startet Claude Opus 5.6 und Sonnet 5.6 — gleiche Preise, mehr Rechenleistung, neue… |
