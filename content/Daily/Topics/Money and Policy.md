@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-22|22 Dec 2026]] | Ley de Rescate aprobada: Cámara 111:42, Senado 55:36 — 166 Artikel liegen bei Präsident De la… |
+| [[Daily/2026-12-23|23 Dec 2026]] | New York im Minus: Nasdaq 24.745,98 (−1,08 %) nach Chip-Gesetz und Nvidia-Rating… |

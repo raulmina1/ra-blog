@@ -25,4 +25,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-22|22 Dec 2026]] | BMWE fördert 260-MW-Exportprojekt in Indien mit 29,97 Mio. € — nucera liefert die Elektrolyseure |
+| [[Daily/2026-12-23|23 Dec 2026]] | OpenAI: Kreditgeber verlangen drei statt fünf Jahre Laufzeit für Chip-Kredite… |

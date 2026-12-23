@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-22|22 Dec 2026]] | Steuerreform scheitert vor Weihnachten — Schwarz-Rot schiebt Entlastung und Reichensteuer ins… |
+| [[Daily/2026-12-23|23 Dec 2026]] | Brent schließt 93,90 \$ (+3,6 %) nach Houthi-Angriffen auf saudische Anlagen — vier Tanker vor… |

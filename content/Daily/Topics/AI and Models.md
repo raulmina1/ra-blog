@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-22|22 Dec 2026]] | Anthropic startet Claude Opus 5.6 und Sonnet 5.6 — gleiche Preise, mehr Rechenleistung, neue… |
+| [[Daily/2026-12-23|23 Dec 2026]] | Anthropic bremst die eigene Forschung: 14-Tage-Sperre für neues Modell „Model 8"… |
