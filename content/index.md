@@ -128,11 +128,11 @@ semantic_class: note
 <!-- DAILY:BEGIN -->
 <div class="home-grid home-grid-2">
 
-<a class="home-card internal" href="./Daily/2026-12-23">
+<a class="home-card internal" href="./Daily/2026-12-24">
   <span class="home-card-icon">🗞️</span>
-  <span class="home-card-title">OpenAI: Kreditgeber verlangen drei statt fünf Jahre Laufzeit…</span>
-  <span class="home-card-desc">> Warum relevant?</span>
-  <span class="home-card-meta">23 Dec 2026 · Daily Brief · 7 stories</span>
+  <span class="home-card-title">OpenAI bringt fertige CI-, Code-Review- und Security-Agenten…</span>
+  <span class="home-card-desc">Fertige Agenten senken die Schwelle, KI in Software-Pipelines zu hängen; Rechtebegrenzung und menschliche Freigabe für Merges und Security-Sign-off.</span>
+  <span class="home-card-meta">24 Dec 2026 · Daily Brief · 7 stories</span>
 </a>
 
 <a class="home-card internal" href="./Daily/">

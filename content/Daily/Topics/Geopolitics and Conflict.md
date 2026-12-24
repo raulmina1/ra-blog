@@ -25,4 +25,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-23|23 Dec 2026]] | OpenAI: Kreditgeber verlangen drei statt fünf Jahre Laufzeit für Chip-Kredite… |
+| [[Daily/2026-12-24|24 Dec 2026]] | Fitch: KI-Wachstum stützt 2027, aber die Kreditqualität hängt am Kapitalmarktzugang |

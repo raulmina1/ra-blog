@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-23|23 Dec 2026]] | New York im Minus: Nasdaq 24.745,98 (−1,08 %) nach Chip-Gesetz und Nvidia-Rating… |
+| [[Daily/2026-12-24|24 Dec 2026]] | DAX 26.305,62 Punkte (+1,41 %) — fünfter Gewinntag, 700 Punkte vom Rekord |

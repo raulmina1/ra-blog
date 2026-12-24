@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-23|23 Dec 2026]] | Brent schließt 93,90 \$ (+3,6 %) nach Houthi-Angriffen auf saudische Anlagen — vier Tanker vor… |
+| [[Daily/2026-12-24|24 Dec 2026]] | FDP-Mitglieder stimmen mit 76,3 % für Abkehr von der Brandmauer zur AfD |

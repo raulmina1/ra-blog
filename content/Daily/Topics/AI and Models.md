@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-23|23 Dec 2026]] | Anthropic bremst die eigene Forschung: 14-Tage-Sperre für neues Modell „Model 8"… |
+| [[Daily/2026-12-24|24 Dec 2026]] | OpenAI bringt fertige CI-, Code-Review- und Security-Agenten in die Agents-API-Beta |
