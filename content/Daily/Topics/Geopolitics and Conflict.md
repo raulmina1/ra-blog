@@ -25,4 +25,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-24|24 Dec 2026]] | Fitch: KI-Wachstum stützt 2027, aber die Kreditqualität hängt am Kapitalmarktzugang |
+| [[Daily/2026-12-25|25 Dec 2026]] | OpenAI senkt Umsatzprognose von 70 auf 50 Mrd. \$ — Datencenter-Anleihen rentieren nahe 10 % |

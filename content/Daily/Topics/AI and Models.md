@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-24|24 Dec 2026]] | OpenAI bringt fertige CI-, Code-Review- und Security-Agenten in die Agents-API-Beta |
+| [[Daily/2026-12-25|25 Dec 2026]] | OpenAI nimmt EIM-1 wieder in Betrieb — ein Mitarbeiter hatte die Sicherheitsüberwachung entfernt |

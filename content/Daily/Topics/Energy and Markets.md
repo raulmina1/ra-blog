@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-24|24 Dec 2026]] | FDP-Mitglieder stimmen mit 76,3 % für Abkehr von der Brandmauer zur AfD |
+| [[Daily/2026-12-25|25 Dec 2026]] | Merz will den EU-Haushalt 2028–2034 nur mittragen, wenn alle Staaten die Ukraine finanzieren |
