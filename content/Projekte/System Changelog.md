@@ -25,6 +25,10 @@ for the pipeline itself.
 
 <!-- ENTRIES -->
 
+### 25 Dec 2026
+- **2 new automations**
+  - Finance Graph · täglich 20:45 — knowledge graph
+
 ### 22 Dec 2026
 - **1 new automation**
 
