@@ -25,4 +25,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-25|25 Dec 2026]] | OpenAI senkt Umsatzprognose von 70 auf 50 Mrd. \$ — Datencenter-Anleihen rentieren nahe 10 % |
+| [[Daily/2026-12-26|26 Dec 2026]] | OpenAI senkt Umsatzprognose von 70 auf 50 Mrd. \$ — Datencenter-Anleihen rentieren nahe 10 % |

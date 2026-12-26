@@ -128,11 +128,11 @@ semantic_class: note
 <!-- DAILY:BEGIN -->
 <div class="home-grid home-grid-2">
 
-<a class="home-card internal" href="./Daily/2026-12-25">
+<a class="home-card internal" href="./Daily/2026-12-26">
   <span class="home-card-icon">🗞️</span>
   <span class="home-card-title">OpenAI nimmt EIM-1 wieder in Betrieb — ein Mitarbeiter hatte…</span>
   <span class="home-card-desc">Die Ursache war diesmal ein Mensch, nicht das Modell.</span>
-  <span class="home-card-meta">25 Dec 2026 · Daily Brief · 7 stories</span>
+  <span class="home-card-meta">26 Dec 2026 · Daily Brief · 7 stories</span>
 </a>
 
 <a class="home-card internal" href="./Daily/">
