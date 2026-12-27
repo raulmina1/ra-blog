@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-26|26 Dec 2026]] | Video-Streit mit KI-Vorwurf: Regierung spricht von Manipulation, Petro kündigt Klage wegen… |
+| [[Daily/2026-12-27|27 Dec 2026]] | Ley 2646 de 2026 (Ley de Rescate Económico) in Kraft — sechs Monate Sondervollmachten |
