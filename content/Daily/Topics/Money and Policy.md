@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-27|27 Dec 2026]] | Ley 2646 de 2026 (Ley de Rescate Económico) in Kraft — sechs Monate Sondervollmachten |
+| [[Daily/2026-12-28|28 Dec 2026]] | Trump lässt Chip-Exportgesetz ohne Unterschrift in Kraft — Peking droht mit Rache, DAX am… |

@@ -25,4 +25,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-27|27 Dec 2026]] | Wasserstoff-Kernnetz: einheitliche Marktinformations-Plattform live, über 6 GW reserviert |
+| [[Daily/2026-12-28|28 Dec 2026]] | Belgien und Deutschland: Banken schalten über die Feiertage Online-Banking und Apps ab — ohne… |

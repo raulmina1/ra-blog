@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-27|27 Dec 2026]] | MultiVerse: Agenten scheitern vor allem daran, dass sie den Nutzer nicht fragen |
+| [[Daily/2026-12-28|28 Dec 2026]] | Opus 5.6 erreicht Fable-5.2-Niveau für etwa ein Zehntel der Rechenkosten — GPT-5.6 Sol und… |

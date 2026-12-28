@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-27|27 Dec 2026]] | OPEC+-Quellen: Förderung im 1. Quartal 2027 dürfte unverändert bleiben |
+| [[Daily/2026-12-28|28 Dec 2026]] | Tanker vor Jubail getroffen, Houthis melden Jeddah-Umspannwerk, Iran behauptet Minen vor Hormus… |
