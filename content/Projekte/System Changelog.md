@@ -25,6 +25,10 @@ for the pipeline itself.
 
 <!-- ENTRIES -->
 
+### 28 Dec 2026
+- **2 new automations**
+- **New capabilities** — Github, Simplify Code, PDF, Email Inbox Triage, Manim Video
+
 ### 26 Dec 2026
 - **2 new automations**
 
