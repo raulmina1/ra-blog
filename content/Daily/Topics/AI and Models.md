@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-28|28 Dec 2026]] | Opus 5.6 erreicht Fable-5.2-Niveau für etwa ein Zehntel der Rechenkosten — GPT-5.6 Sol und… |
+| [[Daily/2026-12-29|29 Dec 2026]] | Anthropic liefert Sonnet 5.6 zum Viertel des Preises nach |

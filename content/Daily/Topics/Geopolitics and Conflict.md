@@ -25,4 +25,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-28|28 Dec 2026]] | Belgien und Deutschland: Banken schalten über die Feiertage Online-Banking und Apps ab — ohne… |
+| [[Daily/2026-12-29|29 Dec 2026]] | Lhyfe verkauft 30 % an Messer und finanziert Normandie |

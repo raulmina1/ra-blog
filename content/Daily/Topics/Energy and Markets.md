@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-28|28 Dec 2026]] | Tanker vor Jubail getroffen, Houthis melden Jeddah-Umspannwerk, Iran behauptet Minen vor Hormus… |
+| [[Daily/2026-12-29|29 Dec 2026]] | Ölschwäche trotz Kuba-Angriff |

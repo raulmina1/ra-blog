@@ -128,11 +128,11 @@ semantic_class: note
 <!-- DAILY:BEGIN -->
 <div class="home-grid home-grid-2">
 
-<a class="home-card internal" href="./Daily/2026-12-28">
+<a class="home-card internal" href="./Daily/2026-12-29">
   <span class="home-card-icon">🗞️</span>
-  <span class="home-card-title">Opus 5.6 erreicht Fable-5.2-Niveau für etwa ein Zehntel der…</span>
-  <span class="home-card-desc">Der Wettbewerb läuft nicht mehr über Rangplätze, sondern über Zufriedenheit pro Aufgabe und Antwortlatenz: gleiche Qualität für einen Zehntel Betrag.</span>
-  <span class="home-card-meta">28 Dec 2026 · Daily Brief · 7 stories</span>
+  <span class="home-card-title">Anthropic liefert Sonnet 5.6 zum Viertel des Preises nach</span>
+  <span class="home-card-desc">Der Preisverfall an der zweiten Reihe ist für Kostenmodelle wichtiger als der Spitzenplatz: Ein Agent, der 6.000 Token ausgibt.</span>
+  <span class="home-card-meta">29 Dec 2026 · Daily Brief · 7 stories</span>
 </a>
 
 <a class="home-card internal" href="./Daily/">
