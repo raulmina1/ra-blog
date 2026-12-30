@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-29|29 Dec 2026]] | Anthropic liefert Sonnet 5.6 zum Viertel des Preises nach |
+| [[Daily/2026-12-30|30 Dec 2026]] | Vier Staaten: eidliche Erklärungen belasten OpenAI und Anthropic |

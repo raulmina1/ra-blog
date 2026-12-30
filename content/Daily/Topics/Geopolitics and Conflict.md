@@ -25,4 +25,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-29|29 Dec 2026]] | Lhyfe verkauft 30 % an Messer und finanziert Normandie |
+| [[Daily/2026-12-30|30 Dec 2026]] | S&P: KI-Verpflichtungen „können derzeit unbekannte Höhe übersteigen" |

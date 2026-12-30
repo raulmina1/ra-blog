@@ -128,11 +128,11 @@ semantic_class: note
 <!-- DAILY:BEGIN -->
 <div class="home-grid home-grid-2">
 
-<a class="home-card internal" href="./Daily/2026-12-29">
+<a class="home-card internal" href="./Daily/2026-12-30">
   <span class="home-card-icon">🗞️</span>
-  <span class="home-card-title">Anthropic liefert Sonnet 5.6 zum Viertel des Preises nach</span>
-  <span class="home-card-desc">Der Preisverfall an der zweiten Reihe ist für Kostenmodelle wichtiger als der Spitzenplatz: Ein Agent, der 6.000 Token ausgibt.</span>
-  <span class="home-card-meta">29 Dec 2026 · Daily Brief · 7 stories</span>
+  <span class="home-card-title">Vier Staaten: eidliche Erklärungen belasten OpenAI und…</span>
+  <span class="home-card-desc">Aus der Policy-Debatte wird ein Gerichtsverfahren mit Vollzugsrisiko: Sollte eine Pause verfügt werden.</span>
+  <span class="home-card-meta">30 Dec 2026 · Daily Brief · 7 stories</span>
 </a>
 
 <a class="home-card internal" href="./Daily/">
