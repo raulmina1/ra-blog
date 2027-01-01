@@ -128,11 +128,11 @@ semantic_class: note
 <!-- DAILY:BEGIN -->
 <div class="home-grid home-grid-2">
 
-<a class="home-card internal" href="./Daily/2026-12-31">
+<a class="home-card internal" href="./Daily/2027-01-01">
   <span class="home-card-icon">🗞️</span>
-  <span class="home-card-title">Vier Staaten: eidliche Erklärungen belasten OpenAI und…</span>
-  <span class="home-card-desc">Aus der Policy-Debatte wird ein Gerichtsverfahren mit Vollzugsrisiko: Sollte eine Pause verfügt werden.</span>
-  <span class="home-card-meta">31 Dec 2026 · Daily Brief · 7 stories</span>
+  <span class="home-card-title">Amazon Bedrock Managed Agents for OpenAI in der Vorschau</span>
+  <span class="home-card-desc">Agenten werden von „Modell + eigener Code' zu einem Cloud-Baustein mit Cloud-Rechten.</span>
+  <span class="home-card-meta">1 Jan 2027 · Daily Brief · 7 stories</span>
 </a>
 
 <a class="home-card internal" href="./Daily/">

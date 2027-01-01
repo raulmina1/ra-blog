@@ -25,4 +25,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-31|31 Dec 2026]] | S&P: KI-Verpflichtungen „können derzeit unbekannte Höhe übersteigen" |
+| [[Daily/2027-01-01|1 Jan 2027]] | Salzgitter: alle 20 Elektrolyse-Stacks am Standort — 100 MW, 9.000 t/Jahr, aber nur 6 % des… |

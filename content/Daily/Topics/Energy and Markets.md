@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2026-12-31|31 Dec 2026]] | Kretschmer fordert Rückkehr zu russischem Öl und Gas |
+| [[Daily/2027-01-01|1 Jan 2027]] | Brent schließt bei 90,33 \$ (+7,0 %) — bester Jahresgewinn seit 2021, +48 % |
