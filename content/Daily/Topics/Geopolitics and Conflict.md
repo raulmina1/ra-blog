@@ -25,4 +25,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2027-01-01|1 Jan 2027]] | Salzgitter: alle 20 Elektrolyse-Stacks am Standort — 100 MW, 9.000 t/Jahr, aber nur 6 % des… |
+| [[Daily/2027-01-02|2 Jan 2027]] | USA und Israel greifen Iran an — erste Großoperation seit drei Monaten, „mehrtägige" Einsätze |

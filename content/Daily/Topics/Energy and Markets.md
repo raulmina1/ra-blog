@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2027-01-01|1 Jan 2027]] | Brent schließt bei 90,33 \$ (+7,0 %) — bester Jahresgewinn seit 2021, +48 % |
+| [[Daily/2027-01-02|2 Jan 2027]] | Öl: Angriff fiel in die Handelspause — Brent 90,33 \$ gilt als Niveau „vor den Bomben", Reopen… |

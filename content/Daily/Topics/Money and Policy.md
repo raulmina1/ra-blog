@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2027-01-01|1 Jan 2027]] | Gasolina sube 10,8 % desde el 1 de enero: 17.000 pesos por galón |
+| [[Daily/2027-01-02|2 Jan 2027]] | Bancolombia recorta 2027 a 2,0 % de crecimiento y ve inflación cerca de 7,5 % a mediados de año |

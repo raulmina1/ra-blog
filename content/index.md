@@ -128,11 +128,11 @@ semantic_class: note
 <!-- DAILY:BEGIN -->
 <div class="home-grid home-grid-2">
 
-<a class="home-card internal" href="./Daily/2027-01-01">
+<a class="home-card internal" href="./Daily/2027-01-02">
   <span class="home-card-icon">🗞️</span>
-  <span class="home-card-title">Amazon Bedrock Managed Agents for OpenAI in der Vorschau</span>
-  <span class="home-card-desc">Agenten werden von „Modell + eigener Code' zu einem Cloud-Baustein mit Cloud-Rechten.</span>
-  <span class="home-card-meta">1 Jan 2027 · Daily Brief · 7 stories</span>
+  <span class="home-card-title">Google verdoppelt zum 1. Januar die API-Preise für Gemini 3.8…</span>
+  <span class="home-card-desc">Für jede Agenten-Kostenrechnung heißt das: gleiche Kette, doppelter Preis pro Turn (1.000 Agentenschritte à 20k Input/2k Output: 45 &#36; statt 22,50 &#36;).</span>
+  <span class="home-card-meta">2 Jan 2027 · Daily Brief · 7 stories</span>
 </a>
 
 <a class="home-card internal" href="./Daily/">

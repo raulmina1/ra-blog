@@ -26,4 +26,4 @@ This page is a **thread**: every daily issue that touches this topic is filed he
 
 | Date | Story |
 |---|---|
-| [[Daily/2027-01-01|1 Jan 2027]] | Amazon Bedrock Managed Agents for OpenAI in der Vorschau |
+| [[Daily/2027-01-02|2 Jan 2027]] | Google verdoppelt zum 1. Januar die API-Preise für Gemini 3.8 Flash und 3.6 Flash |
